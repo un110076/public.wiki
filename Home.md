@@ -1,1 +1,1 @@
-# Welcome to Uwe Naumann's public wiki!
+# Uwe Naumann's public wiki!
